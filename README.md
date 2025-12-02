@@ -10,3 +10,7 @@ You can add, check off, delete, and clear items. The list is saved in **localSto
 - Sort items (by input, description, or packed status)
 - Clear the entire list
 - Data persistence using localStorage
+
+## Live Demo
+
+Check out the live version [here](https://travel-lister.vercel.app/)
